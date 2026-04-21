@@ -1,0 +1,114 @@
+
+.books-page {
+  padding: 30px 40px;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+
+/* List reset */
+.books-list {
+  list-style: none;
+  padding: 0;
+}
+
+/* Card */
+.book-card {
+  background: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Main layout */
+.book_list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Sections */
+.section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.section.info {
+  flex: 2;
+}
+
+.section.progress {
+  flex: 1;
+  align-items: center;
+  border-left: 1px solid #e2e8f0;
+  padding-left: 20px;
+}
+
+.section.chapter {
+  flex: 1;
+  border-left: 1px solid #e2e8f0;
+  padding-left: 20px;
+}
+
+
+.book_item p:first-child {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.book_item p:nth-child(2) {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+.book_item p:nth-child(3) {
+  font-size: 14px;
+  color: #475569;
+}
+
+/* Actions */
+.actions span {
+  font-size: 13px;
+  color: #38bdf8;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.actions span:hover {
+  text-decoration: underline;
+}
+
+.section.progress .CircularProgressbar {
+  width: 70px;
+  height: 70px;
+}
+
+.section.progress p {
+ margin-top: 5px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Chapter */
+.section.chapter p:first-child {
+  font-size: 12px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.section.chapter button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.section.chapter button:hover {
+  background-color: #1d4ed8;
+}

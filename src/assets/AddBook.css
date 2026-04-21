@@ -1,0 +1,61 @@
+/* Container */
+.add-book-container {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Title */
+.add-book-title {
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* Form layout */
+.add-book-form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Inputs */
+.input-field {
+  flex: 1;
+  min-width: 200px;
+
+  padding: 10px;
+  border: 1px solid #cbd5f5;
+  border-radius: 6px;
+
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+/* Focus effect */
+.input-field:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* Button */
+.add-btn {
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover */
+.add-btn:hover {
+  background-color: #1d4ed8;
+}

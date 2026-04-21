@@ -1,18 +1,28 @@
-import React from 'react'
+import React from 'react';
+import '../assets/AddBook.css';
 
 const AddBook = () => {
   return (
-    <div>
-           <h2>ADD NEW BOOK</h2>
-        <form action="">
+    <div className="add-book-container">
+      <h2 className="add-book-title">ADD NEW BOOK</h2>
 
-            <input type="text" name="" id=""  placeholder='Addk title'/>
-            <input type="text" value="" placeholder='Author'/>
-            <button>ADD BOOK</button>
-         
-        </form>
+      <form className="add-book-form">
+        <input 
+          type="text" 
+          placeholder="Book title" 
+          className="input-field"
+        />
+
+        <input 
+          type="text" 
+          placeholder="Author" 
+          className="input-field"
+        />
+
+        <button className="add-btn">ADD BOOK</button>
+      </form>
     </div>
-  )
-}
+  );
+};
 
-export default AddBook
+export default AddBook;
